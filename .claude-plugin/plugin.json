@@ -1,0 +1,20 @@
+{
+  "name": "reel-script",
+  "displayName": "Reel Script",
+  "version": "1.1.0",
+  "description": "Writes short reel scripts (under 1 minute) with a strong hook and a proven 7-part structure, in Spanish or English. Type 'I want a reel script' or 'Quiero un guion de reel' and Claude shows a short form to copy, fill in and paste. Creado por @corigayoso, con cariño.",
+  "author": {
+    "name": "Cori Gayoso"
+  },
+  "license": "MIT",
+  "keywords": [
+    "reels",
+    "reel script",
+    "guion",
+    "instagram",
+    "tiktok",
+    "hooks",
+    "content"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
